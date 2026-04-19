@@ -1,4 +1,4 @@
-# List of Random Domain Redirects I Found While Domain Hopping
+## List of Random Domain Redirects I Found While Domain Hopping
 
 Some of these make genuinely no sense to me, so that's why I made this.
 
